@@ -16,10 +16,12 @@ A custom user model is implemented to allow flexibility and extensibility.
 
 Key characteristics:
 - Email is used as the unique identifier for authentication.
-- Users can have **multiple roles** simultaneously.
+- Role-Based Access Control (RBAC) is enforced using role-specific profiles.
 - Core authentication data is separated from domain-specific information.
 
-This design allows a single user to act in different roles without duplicating accounts.
+Each user interacts with the system through a clearly defined role, such as Patient or Doctor, enforced via dedicated profiles and custom permission classes.  
+This design ensures clarity, security, and prevents role conflicts during system usage.
+
 
 ---
 
