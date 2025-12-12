@@ -135,7 +135,8 @@ Each application contains:
 The UML diagram illustrates the relationships between the main system entities, including users, roles, profiles, consultations, sponsorships, inventory, NGOs, education, and support modules.
 
 🔗 **UML Diagram:**  
-[Add UML Diagram Image or File Here]
+
+![Healthcare Platform Entity-2025-12-12-211522](https://github.com/user-attachments/assets/8eefa057-c354-4617-9273-c705cb6499bf)
 
 ---
 
