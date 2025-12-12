@@ -125,7 +125,6 @@ Each application contains:
 - `serializers.py`
 - `views.py`
 - `urls.py`
-- `permissions.py` (when applicable)
 
 <img width="305" height="858" alt="image" src="https://github.com/user-attachments/assets/e7f9fb16-7b35-4425-b374-26ea4f53b65b" />
 
