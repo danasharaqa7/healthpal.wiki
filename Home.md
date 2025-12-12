@@ -140,11 +140,17 @@ The UML diagram illustrates the relationships between the main system entities, 
 ---
 
 ## API Documentation
-All backend APIs are fully documented using **Swagger (OpenAPI)**.
+HealthPal APIs are documented using **OpenAPI (Swagger)**.
 
-🔗 **Swagger UI:**  
-http://localhost:8001/swagger/  
-*(Available after running the project)*
+The documentation is available in two formats:
+
+- **Interactive Swagger UI:**  
+  http://localhost:8001/swagger/  
+  *(Available after running the project)*
+
+- **Static OpenAPI Specification:**  
+  A complete OpenAPI schema is provided in `schema.yaml`.
+
 
 ---
 
