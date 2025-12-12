@@ -1,94 +1,83 @@
-HealthPal – Digital Healthcare Support Platform
-Overview
+# Welcome to HealthPal Project Wiki!
 
-HealthPal is a RESTful backend system designed to support healthcare accessibility through digital solutions.
-The platform connects patients, doctors, donors, and NGOs in a unified system that facilitates medical consultations, healthcare donations, and resource management.
+## Overview
+HealthPal is a RESTful API backend platform designed to support patients, doctors, donors, and NGOs through a unified healthcare system.  
+The system focuses on secure medical services, transparent sponsorships, distributed inventory management, health education, and psychological support.
 
-This project was developed as part of the Advanced Software Engineering course, with a strong focus on software architecture, scalability, security, and clean backend design.
+This project is developed as part of the **Advanced Software Engineering** course.
 
-Problem Statement
+---
 
-Access to healthcare services can be limited due to geographical, financial, or organizational constraints.
-HealthPal addresses this challenge by providing a centralized digital platform that enables:
+## Core Features
 
-Remote medical consultations
+### Feature 1: User Management & Authentication
+- Custom Django user model with email-based authentication.
+- Role-Based Access Control (RBAC) supporting multiple roles per user.
+- Separate domain profiles for patients and doctors.
 
-Transparent healthcare donations and sponsorships
+### Feature 2: Medical Consultations
+- Doctor-defined availability slots.
+- Secure consultation booking system.
+- Multiple consultation types (video, audio-only, messaging).
+- Personalized consultation history for doctors and patients.
 
-Organized management of medical resources by NGOs
+### Feature 3: Sponsorships & Donations
+- Medical sponsorship case creation and management.
+- Secure donation processing.
+- Automatic funding progress tracking.
+- Financial transparency through expense receipts.
 
-Project Goals
+### Feature 4: Inventory Management
+- Centralized medical items catalog.
+- Distributed inventory provided by donors and distributors.
+- Patient medical item requests fulfilled by NGOs.
 
-The main goals of HealthPal are:
+### Feature 5: NGO & Medical Missions
+- Verified NGO registry managed by administrators.
+- Public medical missions and healthcare campaigns.
+- NGO-led coordination of medical services.
 
-To build a secure and scalable backend API
+### Feature 6: Health Education
+- Health guides and educational articles.
+- Health alerts and emergency warnings.
+- Online medical webinars and awareness sessions.
 
-To apply modern software engineering practices
+### Feature 7: Psychological Support
+- Doctor-moderated support groups.
+- Anonymous patient–doctor chat sessions using UUID-based identifiers.
+- Secure and privacy-focused messaging system.
 
-To clearly separate responsibilities between system components
+---
 
-To support multiple user roles with controlled access
+## Technologies & Tools Used
+- **Backend Framework:** Django, Django REST Framework (DRF)
+- **Database:** MySQL
+- **API Documentation:** Swagger (OpenAPI)
+- **Containerization:** Docker & Docker Compose
+- **Authentication & Security:** Custom RBAC permissions
+- **Version Control:** Git & GitHub
 
-To provide clear API documentation and system transparency
+---
 
-Target Users
+## API Documentation
+All backend APIs are fully documented using **Swagger (OpenAPI)**.
 
-HealthPal supports multiple user roles:
+🔗 **Swagger UI:**  
+http://localhost:8001/swagger/  
+*(Available after running the project)*
 
-Patients – request medical consultations and receive support
+---
 
-Doctors – provide consultations and medical guidance
+## Demo
+A demo video demonstrating the main system workflows is available at the following link:
 
-Donors – sponsor medical cases and contribute donations
+🎥 **Demo Video:**  
+https://drive.google.com/drive/folders/18fRbzJmQLBays6ecs-vQwiIg_OGVRoZ1?usp=sharing
 
-NGOs – manage medical resources and campaigns
+The demo showcases:
+- User registration and role assignment.
+- Medical consultation booking.
+- Sponsorship and donation flow.
+- Inventory requests and fulfillment.
+- Anonymous psychological support sessions.
 
-Each role has specific permissions enforced using Role-Based Access Control (RBAC).
-
-Development Approach
-
-The system was developed using a modular and layered architecture, where each major feature is implemented as an independent module.
-This approach improves:
-
-Maintainability
-
-Testability
-
-Scalability
-and allows future extensions without impacting existing functionality.
-
-Documentation & Tools
-
-This documentation is maintained using GitHub Wiki and serves as:
-
-A technical reference for the project
-
-A guide for running and testing the system
-
-A support document for the project demo
-
-API endpoints are documented using Swagger / Postman, and testing is performed to validate the main system functionalities.
-
-Wiki Structure
-
-This Wiki is organized into the following sections:
-
-Getting Started
-
-Project Architecture
-
-Login and Authentication
-
-Medical Consultations Module
-
-Donations & Sponsorship Module
-
-NGO & Resource Management
-
-API Documentation
-
-Testing
-
-Technologies
-
-Each section focuses on a specific aspect of the system design and implementation.
