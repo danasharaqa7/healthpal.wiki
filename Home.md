@@ -54,8 +54,89 @@ This project is developed as part of the **Advanced Software Engineering** cours
 - **Database:** MySQL
 - **API Documentation:** Swagger (OpenAPI)
 - **Containerization:** Docker & Docker Compose
-- **Authentication & Security:** Custom RBAC permissions
+- **Authentication & Security:** Custom Role-Based Access Control (RBAC)
 - **Version Control:** Git & GitHub
+
+---
+
+## Project Architecture
+HealthPal follows a **layered architecture** with clearly separated responsibilities to ensure scalability, maintainability, and security.
+
+The main architectural layers include:
+
+- **Presentation Layer:**  
+  RESTful APIs implemented using Django REST Framework (Views).
+
+- **Business Logic Layer:**  
+  Serializers and application logic handling validation, workflows, and business rules.
+
+- **Data Access Layer:**  
+  Django ORM managing interactions with the MySQL relational database.
+
+- **Security (Cross-Cutting Layer):**  
+  Role-Based Access Control (RBAC) and custom permissions applied across all layers to enforce access rules.
+
+This architecture ensures clear separation of concerns and supports future system expansion.
+
+---
+
+## Why Django & Django REST Framework?
+Django and Django REST Framework (DRF) were chosen due to their suitability for building secure, scalable, and maintainable backend systems.
+
+Key reasons include:
+
+- **Rapid Development:**  
+  Built-in features reduce boilerplate code and speed up development.
+
+- **Security:**  
+  Django provides strong built-in protection against common vulnerabilities and supports secure authentication.
+
+- **Scalability:**  
+  Modular app-based structure allows independent feature development.
+
+- **REST API Support:**  
+  DRF simplifies API creation, serialization, validation, and permission handling.
+
+- **Admin Panel:**  
+  Django Admin enables efficient system monitoring and moderation.
+
+---
+
+## File Structure
+The HealthPal project follows a modular Django app-based structure.
+
+### Root Directory:
+- `docker-compose.yml` – Container orchestration.
+- `Dockerfile` – Backend service configuration.
+- `requirements.txt` – Python dependencies.
+- `manage.py` – Django entry point.
+
+### Main Applications:
+- `users/` – User management and RBAC.
+- `consultations/` – Medical consultations and availability.
+- `sponsorships/` – Sponsorship cases and donations.
+- `inventory/` – Medical inventory and patient requests.
+- `ngo/` – NGOs and medical missions.
+- `education/` – Health education content.
+- `support/` – Psychological support and anonymous chat.
+
+Each application contains:
+- `models.py`
+- `serializers.py`
+- `views.py`
+- `urls.py`
+- `permissions.py` (when applicable)
+
+<img width="305" height="858" alt="image" src="https://github.com/user-attachments/assets/e7f9fb16-7b35-4425-b374-26ea4f53b65b" />
+
+
+---
+
+## UML Diagram
+The UML diagram illustrates the relationships between the main system entities, including users, roles, profiles, consultations, sponsorships, inventory, NGOs, education, and support modules.
+
+🔗 **UML Diagram:**  
+[Add UML Diagram Image or File Here]
 
 ---
 
@@ -80,4 +161,3 @@ The demo showcases:
 - Sponsorship and donation flow.
 - Inventory requests and fulfillment.
 - Anonymous psychological support sessions.
-
